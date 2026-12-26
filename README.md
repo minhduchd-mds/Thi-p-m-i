@@ -1,4 +1,30 @@
-## v2.5 — Premium Wedding Editor (23/10/2026)
+# Hỷ Studio
+
+Thiết kế thiệp cưới và xem thử trước khi gửi.
+
+**Web · Editor**　·　[Trang dự án](https://minhduchd-mds.github.io/hy-studio/)　·　[CI](https://github.com/minhduchd-mds/Thi-p-m-i/actions)
+
+## Trải nghiệm chính
+
+Chọn mẫu thiệp → Chỉnh nội dung từng trang → Xem thử trên điện thoại.
+
+> Dùng thông tin mẫu khi thử luồng chia sẻ.
+
+## Bắt đầu
+
+Sau khi chuẩn bị môi trường theo tài liệu bên dưới, chạy từ thư mục gốc.
+
+```sh
+node server.js
+```
+
+## Cấu trúc chính
+
+[`public/`](public/)　·　[`docs/`](docs/)　·　[`tests/`](tests/)
+
+---
+
+## Tài liệu kỹ thuật
 
 - Header sticky có chọn trang, trạng thái lưu, undo/redo, xem trước, xuất PDF và xuất bản; bỏ các subtitle không cần thiết.
 - Thanh công cụ dọc **Mẫu / Khối / Ảnh / Chữ / Trang / Map / QR / Nhạc / Lớp** có thao tác thật, điều hướng panel hoặc thêm khối.
@@ -49,7 +75,7 @@
 - Kiểm tra: `npm run check`, `node server.js` rồi `npm run test:api`. Trình duyệt phải kiểm tra thêm Chrome/Safari và xuất ảnh với font tải qua mạng.
 - Luồng cổng chuyển editor sang `/studio.html`; link chia sẻ v1 / edit token trên thiết bị vẫn tương thích qua trang v1 và luồng chuyển đổi v2. Trước khi đưa production cần regression test browser, server production persistence, hạn mức upload, CSP và chính sách quyền riêng tư.
 
-# Hỷ Studio · Thiệp cưới web tương tác
+## Hỷ Studio · Thiệp cưới web tương tác
 
 ## Cổng chào 3D và sảnh chức năng — v1.3 (20/10/2026)
 
